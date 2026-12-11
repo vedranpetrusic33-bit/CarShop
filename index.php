@@ -60,4 +60,4 @@ $calculator = new PriceCalculator();
 
 $total = $calculator->calculateTotal($order);
 
-echo "Total price: " . $total . " EUR";
+echo "Order total: " . $order->getTotalPrice() . " EUR";

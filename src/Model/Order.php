@@ -20,6 +20,17 @@ class Order
         return $this->customer;
     }
 
+    public function getTotalPrice(): int
+    {
+    $total = 0;
+
+    foreach ($this->products as $product) {
+        $total += $product->getPrice();
+    }
+
+    return $total;
+}
+
     public function getProducts(): array
     {
         return $this->products;
