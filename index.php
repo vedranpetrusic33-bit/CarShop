@@ -4,6 +4,7 @@ require_once 'src/Model/Address.php';
 require_once 'src/Model/Customer.php';
 require_once 'src/Model/Product.php';
 require_once 'src/Model/Order.php';
+require_once 'src/Model/PriceCalculator.php';
 
 $address = new Address(
     'Zagreb',
@@ -53,4 +54,10 @@ $order->addProduct($product1);
 $order->addProduct($product2);
 $order->addProduct($product3);
 
-var_dump($order);
+    //var_dump($order);
+
+$calculator = new PriceCalculator();
+
+$total = $calculator->calculateTotal($order);
+
+echo "Total price: " . $total . " EUR";
