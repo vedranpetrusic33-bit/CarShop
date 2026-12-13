@@ -56,8 +56,8 @@ $order->addProduct($product3);
 
     //var_dump($order);
 
-$calculator = new PriceCalculator();
+$calculator = new PriceCalculator(0.25, 1500);
 
-$total = $calculator->calculateTotal($order);
+$total = $calculator->calculateGrandTotal($order);
 
-echo "Order total: " . $order->getTotalPrice() . " EUR";
+echo "Order total: " . number_format($total / 100, 2) . " EUR";
