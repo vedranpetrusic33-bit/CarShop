@@ -1,5 +1,7 @@
 <?php
 
+namespace CarShop\Model;
+
 class Customer
 {
     protected string $name;

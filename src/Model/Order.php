@@ -1,5 +1,7 @@
 <?php
 
+namespace CarShop\Model;
+
 class Order
 {
     protected Customer $customer;

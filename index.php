@@ -1,5 +1,11 @@
 <?php
 
+use CarShop\Model\Address;
+use CarShop\Model\Customer;
+use CarShop\Model\Product;
+use CarShop\Model\Order;
+use CarShop\Model\PriceCalculator;
+
 require_once 'src/Model/Address.php';
 require_once 'src/Model/Customer.php';
 require_once 'src/Model/Product.php';
@@ -24,7 +30,7 @@ $customer = new Customer(
 $product1 = new Product(
     'BMW',
     'M3',
-    50000,
+    5000000,
     2022,
     'Black',
     30000
@@ -33,7 +39,7 @@ $product1 = new Product(
 $product2 = new Product(
     'Audi',
     'A4',
-    30000,
+    3000000,
     2021,
     'White',
     45000
@@ -42,7 +48,7 @@ $product2 = new Product(
 $product3 = new Product(
     'Mercedes',
     'C-Class',
-    40000,
+    4000000,
     2023,
     'Blue',
     20000
